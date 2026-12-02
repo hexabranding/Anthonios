@@ -90,7 +90,7 @@ export default function ProjectsContact() {
               </div>
               <div>
                 <p className="text-xs tracking-[0.2em] uppercase text-gold mb-1">Email</p>
-                <p className="text-charcoal">[info@anthonios.com]</p>
+                <a href="mailto:anthoniosbuilders@gmail.com" className="text-charcoal hover:text-gold-dark transition-colors">anthoniosbuilders@gmail.com</a>
               </div>
             </div>
 

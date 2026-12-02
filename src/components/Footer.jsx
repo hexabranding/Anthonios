@@ -33,7 +33,7 @@ export default function Footer() {
           <div className="flex flex-col gap-3 text-sm text-white/75">
             <p>Mamoottil House, Paradise Road, Vytilla, Cochin 19, Kerala</p>
             <p>+91 81297 09223</p>
-            <p>[info@anthonios.com]</p>
+            <a href="mailto:anthoniosbuilders@gmail.com" className="hover:text-gold transition-colors">anthoniosbuilders@gmail.com</a>
           </div>
         </div>
       </div>
