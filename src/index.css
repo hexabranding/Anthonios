@@ -1,0 +1,32 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-gold: #C8A96A;
+  --color-gold-dark: #B08D4F;
+  --color-champagne: #E8DCC8;
+  --color-beige: #F5F0E6;
+  --color-cream: #FBF9F5;
+  --color-charcoal: #2B2B2B;
+  --color-warm-gray: #6B6560;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Poppins", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--color-charcoal);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+h1,h2,h3,h4,h5,h6 { font-family: var(--font-heading); }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
