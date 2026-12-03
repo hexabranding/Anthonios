@@ -39,8 +39,10 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col md:flex-row gap-3 justify-between items-center text-xs text-white/45 tracking-wide">
-          <p>Â© {new Date().getFullYear()} ANTHONIOS â€“ Builders & Interiors. All rights reserved.</p>
-          <p>Crafted with care for timeless spaces.</p>
+          <p>&copy; {new Date().getFullYear()} ANTHONIOS &ndash; Builders &amp; Interiors. All rights reserved.</p>
+          <p>
+            Made by <span className="text-gold">Hexa Branding</span>
+          </p>
         </div>
       </div>
     </footer>
