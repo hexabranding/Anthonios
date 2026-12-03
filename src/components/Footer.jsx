@@ -41,7 +41,10 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col md:flex-row gap-3 justify-between items-center text-xs text-white/45 tracking-wide">
           <p>&copy; {new Date().getFullYear()} ANTHONIOS &ndash; Builders &amp; Interiors. All rights reserved.</p>
           <p>
-            Made by <span className="text-gold">Hexa Branding</span>
+            Made by{' '}
+            <a href="https://hexabranding.com" target="_blank" rel="noreferrer" className="text-gold hover:underline">
+              Hexa Branding
+            </a>
           </p>
         </div>
       </div>
